@@ -1,93 +1,89 @@
-# 🌍 OralMicroDb: A Global Oral Microbiome Atlas
+# 🌍 OralMicroDb: An Integrated and Interactive Human Oral Microbiome Resource
 
-OralMicroDb is a global atlas of the human oral microbiome, integrating **77,852 oral microbiome samples** from **440 projects** across **52 countries**.
+OralMicroDb integrates 77,852 human oral 16S rRNA gene sequencing samples from 440 projects across 52 countries and regions, covering six major oral sampling categories and 80+ phenotypes.
 
-Rather than serving solely as a database, OralMicroDb provides a unified ecological framework for understanding how **geography**, **oral ecological niches**, and **aging** jointly shape the human oral microbiome.
+The resource combines consistently reprocessed microbial profiles, manually curated metadata, and interactive analysis tools to support comparative research across populations, sampling sites, and phenotypes.
 
 ---
 
 ## 📖 Study Overview
 
-**Title**
+### 📝 Manuscript Title
 
-*OralMicroDb: A Global Atlas of the Human Oral Microbiome Reveals Ecological Niche Specialization and Age-Associated Remodeling*
+OralMicroDb: An integrated and interactive resource for exploring the human oral microbiome across populations, sampling sites, and phenotypes
 
-### 🔬 Central Discovery
+### ✨ Resource Contribution
 
-The human oral microbiome is organized into **globally shared yet habitat-specialized ecological niches**, which undergo distinct **age-associated remodeling trajectories** across the lifespan.
+OralMicroDb links sample-level microbial composition with sampling-site, geographic, demographic, and phenotype annotations. It provides a foundation for comparative microbiome analyses, disease-associated biomarker discovery, investigation of disease-related mechanisms, and microbiome-based prediction research.
 
 ---
 
-## ✨ Key Findings
+## 🔬 Resource Features and Example Applications
 
-🌎 **Global conservation with ecological heterogeneity**
+### 🧬 Large-scale data integration
 
-The oral microbiome exhibits a globally conserved backbone while maintaining substantial ecological variation across populations.
+OralMicroDb brings together publicly available sequencing datasets and in-house cohorts within a common processing framework. Consistent processing reduces variation introduced by different analytical pipelines, although differences in sampling, DNA extraction, amplified regions, and sequencing platforms remain.
 
-🗺️ **Geography shapes microbial communities**
+### 📋 Manually curated metadata
 
-Geographic variation contributes significantly to oral microbial composition and diversity.
+Sample annotations were curated from sequencing repositories, published studies, and supplementary materials. Available entries were harmonized across sampling categories, geographic information, demographic variables, and phenotypes. Metadata completeness varies across samples and projects.
 
-🦷 **Oral habitats define ecological niches**
+### 🦷 Comparative analysis across sampling categories
 
-Distinct oral habitats harbor highly specialized microbial communities with unique ecological characteristics.
+Descriptive analyses illustrate differences in microbial composition across saliva, dental plaque, periodontal-related samples, oral mucosa, oral tumor-related samples, and other oral samples.
 
-👵 **Aging remodeling is habitat-dependent**
+### 👥 Exploration of age-associated composition
 
-Age-associated microbial remodeling follows habitat-specific trajectories across the oral ecosystem.
+Age-group analyses describe microbial composition within saliva, dental plaque, and oral mucosa. These cross-sectional comparisons do not establish within-individual changes during aging.
 
-💧 **Saliva is a promising aging biomarker**
+### 💧 Chronological age prediction across projects
 
-Salivary microbiomes exhibit the strongest age-discriminative patterns and represent a promising substrate for microbiome-based aging assessment.
+Random forest regression was evaluated using project-grouped five-fold cross-validation, with feature filtering and selection performed exclusively within training folds.
+
+Among the three sampling categories evaluated, saliva achieved the highest overall predictive R² (0.472) and lowest mean absolute error (14.04 years). Saliva and dental plaque models outperformed their respective training-mean baselines, whereas the oral mucosa model did not. These results apply to the current datasets and validation framework; prediction errors remain substantial.
 
 ---
 
 ## 🌐 Interactive Web Portal
 
-OralMicroDb provides an interactive platform for exploring oral microbiome diversity across:
+The web portal supports interactive exploration of microbial profiles and available metadata across:
 
-- 🦠 Taxonomy
-- 🦷 Oral habitats
-- 🏥 Diseases and phenotypes
+- 🦠 Taxonomic groups
+- 🦷 Oral sampling categories
+- 🏥 Phenotypes
 - 🌍 Geographic regions
 - 👥 Demographic variables
-- 📊 Diversity and ecological patterns
 
-Researchers can search microbes, oral sites, and disease phenotypes, and visualize microbial distributions across global oral microbiome datasets.
+🔗 Website: https://www.oralmicrodb.com
 
-### 🔗 Website
+### 📂 Availability
 
-**https://www.oralmicrodb.com**
+The current public website is an initial release, and some resource content and functions are not yet publicly accessible. This repository contains selected summary tables and analysis scripts; it does not currently provide the complete ASV tables, sample-level metadata, or an executable end-to-end processing pipeline.
 
 ---
 
 ## 📊 Database Statistics
 
 | Category | Count |
-|-----------|-----------|
-| 🌍 Countries | 52 |
+|----------|-------|
+| 🌍 Countries and regions | 52 |
 | 📚 Projects | 440 |
 | 🧫 Samples | 77,852 |
 | 🏥 Phenotypes | 80+ |
-| 🦷 Oral Habitats | 20+ |
-| 👥 Age Range | 0–100+ years |
+| 🦷 Major oral sampling categories | 6 |
 
 ---
 
 ## 🏛️ Institution
 
-Developed and maintained by the **Central Laboratory and Fifth Clinical Division, Peking University School and Hospital of Stomatology**.
+Developed and maintained by the Central Laboratory and Fifth Clinical Division, Peking University School and Hospital of Stomatology.
 
 ---
 
 ## 📄 Citation
 
-If you use OralMicroDb in your research, please cite:
+Publication details will be added when available.
 
-> OralMicroDb: A Global Atlas of the Human Oral Microbiome Reveals Ecological Niche Specialization and Age-Associated Remodeling.
+Manuscript title:
 
----
-
-## 🚀 Vision
-
-We envision OralMicroDb as the foundation of a **Global Oral Microbiome Atlas**, enabling researchers to understand how microbial ecology, geographic variation, aging, and disease interact across the human oral ecosystem, ultimately advancing microbiome-based precision medicine and healthy aging.
+> OralMicroDb: An integrated and interactive resource for exploring the human oral microbiome across populations, sampling sites, and phenotypes
